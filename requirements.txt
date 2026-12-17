@@ -1,0 +1,8 @@
+# Dipilih agar sama dengan lingkungan training di Google Colab (Python 3.13).
+# Pilih Python 3.13 (atau 3.12) di "Advanced settings" saat deploy.
+streamlit==1.68.0
+scikit-learn==1.6.1
+Sastrawi==1.0.1
+numpy==2.4.6
+scipy==1.16.3
+joblib==1.6.0
